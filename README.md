@@ -1,17 +1,3 @@
----
-title: Synthetic Data Flywheel
-emoji: 🔄
-colorFrom: green
-colorTo: blue
-sdk: gradio
-sdk_version: 5.9.1
-app_file: app.py
-pinned: false
-license: mit
-short_description: Generate→Filter→FineTune loop with quality pipeline
-python_version: "3.10"
----
-
 # Synthetic Data Flywheel
 
 Generates synthetic training data, filters it for quality, and fine tunes a small language model.
